@@ -1,4 +1,4 @@
-# firtapp
+# firtapp By Alek Nattawat
 
 A basic Dart application.
 
